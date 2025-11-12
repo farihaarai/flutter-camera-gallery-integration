@@ -1,4 +1,4 @@
-# homescreenwidget
+# flutter-camera-gallery-integration
 
 A new Flutter project.
 
